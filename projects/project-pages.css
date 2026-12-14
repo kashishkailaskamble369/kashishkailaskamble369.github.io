@@ -48,3 +48,9 @@ dialog.lb button{display:block;margin:0 0 0 auto;font:700 14px 'IBM Plex Sans',s
 .slide-bar button:hover{border-color:#e8336d;color:#e8336d}
 .slide-bar .count{font-weight:600;color:var(--muted);min-width:4.5em;text-align:center}
 .slide-bar .dl{margin-left:auto;font-weight:600;font-size:15px}
+
+.repo-links{display:flex;gap:12px;flex-wrap:wrap;margin:4px 0 28px}
+.repo-links a{display:inline-flex;align-items:center;padding:9px 18px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none}
+.repo-links a:hover{background:var(--blue-soft)}
+.repo-links a.live{background:#e8336d;border-color:#e8336d;color:#fff}
+.repo-links a.live:hover{background:#cf2a5e}
