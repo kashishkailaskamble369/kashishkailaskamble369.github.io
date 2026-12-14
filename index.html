@@ -90,6 +90,7 @@ h1,h2,h3{font-family:var(--disp);margin:0;letter-spacing:-.02em;font-stretch:75%
 .cl span{display:block;font:400 17px/1.35 var(--read);margin-top:6px}
 .cl:hover strong{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
 .lines.r{text-align:right;align-items:flex-end}
+.tagline{margin:0;font:italic 400 clamp(22px,2.1vw,30px)/1.2 var(--read);max-width:16em;padding-bottom:16px;border-bottom:1px solid currentColor}
 .badge{position:relative;width:132px;height:132px;border-radius:50%;background:var(--tom);color:#fff;border:1px solid var(--line);display:grid;place-items:center;box-shadow:var(--sh);text-decoration:none;rotate:8deg}
 .badge svg{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);animation:spin 16s linear infinite}
 .badge b{font:900 22px/1 var(--disp);font-stretch:70%;text-align:center;text-transform:uppercase}
@@ -116,6 +117,7 @@ h1,h2,h3{font-family:var(--disp);margin:0;letter-spacing:-.02em;font-stretch:75%
     <h1 class="mast" aria-label="Kashish Kamble"><span aria-hidden="true" id="mast"></span></h1>
     <div class="cbody">
       <div class="lines">
+        <p class="tagline">Turning complex data into decisions that drive measurable business impact.</p>
         <a class="cl" href="#work" data-p="wegotyourback"><small>Cover story</small><strong>The scam hunter: <i>91%</i> precision</strong><span>How her model spots fake job ads before students apply.</span></a>
         <a class="cl" href="#work" data-p="nursing-home-llm"><small>Gen AI</small><strong>Can you trust AI with records?</strong><span>She tested GPT models 1,590 times to find out.</span></a>
         <a class="cl" href="#work" data-p="schneider-physical-ai"><small>Strategy</small><strong>Inside Schneider Electric's Physical AI bet</strong><span>45 use cases, 11 sectors, one partner plan.</span></a>
@@ -264,6 +266,15 @@ h1,h2,h3{font-family:var(--disp);margin:0;letter-spacing:-.02em;font-stretch:75%
 .slides p{margin:0;font:800 13px var(--disp);flex:none}
 .slides a{flex:none;width:150px;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .2s}
 .slides a:hover{transform:translateY(-4px) rotate(-1deg)}
+.allbar{display:flex;justify-content:center;margin-top:22px}
+.allgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.ag{display:flex;flex-direction:column;gap:6px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;cursor:pointer;font:inherit;color:var(--ink);box-shadow:var(--sh);border-top:6px solid var(--c);transition:transform .2s}
+.ag:hover{transform:translateY(-3px)}
+.ag small{font:800 11.5px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.ag b{font:900 24px/.95 var(--disp);font-stretch:68%;text-transform:uppercase}
+.ag .mm{display:flex;align-items:baseline;gap:8px;margin-top:auto}.ag .mm strong{font:900 26px var(--disp);font-stretch:62%;color:var(--c)}.ag .mm span{font-size:14px;color:var(--ink2)}
+.ag .top{align-self:flex-start;font:800 11px var(--body);background:var(--sun);color:var(--ink);border-radius:999px;padding:3px 9px}
+@media(max-width:900px){.allgrid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.allgrid{grid-template-columns:1fr}}
 .hint2{text-align:center;margin:18px auto 0;max-width:640px;font:400 18px/1.5 var(--read);color:var(--ink2)}
 .hint2 b{font-family:var(--body);color:var(--vio)}
 .card .open{display:none;margin-top:12px;width:100%;min-height:44px;border-radius:999px;border:0;background:#fff;color:var(--ink);font:800 14px var(--body);cursor:pointer;box-shadow:0 10px 20px -10px rgba(0,0,0,.5)}
@@ -292,6 +303,8 @@ html.lock{overflow:hidden}
   </div>
   <div class="car" id="car" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Projects. Use left and right arrow keys."></div>
   <div class="cnav"><button type="button" id="prev" aria-label="Previous project">←</button><span id="count" aria-live="polite">1 / 11</span><button type="button" id="next" aria-label="Next project">→</button></div>
+  <div class="allbar"><button type="button" class="btn t" id="allbtn" aria-expanded="false" aria-controls="allgrid">View all 11 projects at a glance ↓</button></div>
+  <div class="allgrid" id="allgrid" hidden></div>
   <p class="hint2">👆 Click the front card (or <b>Open the story</b>) to read the full project: the question, what I did, the result, slides and code.</p>
   <dialog class="dlg" id="dlg" aria-labelledby="dlg-t"><article class="det" id="det"></article></dialog>
 </div></section>
@@ -323,6 +336,7 @@ html.lock{overflow:hidden}
 .xp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
 .x{border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:var(--sh);background:#fff;transition:transform .2s}
 .x:hover{transform:translateY(-4px) rotate(-.5deg)}
+.x.wide{grid-column:1/-1}
 .x .when{display:inline-block;font:800 12px var(--disp);padding:5px 10px;border-radius:999px;border:1.5px solid var(--line)}
 .x h3{font-size:26px;line-height:.98;margin:14px 0 6px;text-transform:uppercase;font-stretch:68%}
 .x .org{font-weight:700;color:var(--ink2);margin:0 0 10px;font-size:15px}
@@ -335,10 +349,12 @@ html.lock{overflow:hidden}
   <div class="xp">
     <div class="x"><span class="when">May – Aug 2026</span><h3>Strategy Consultant</h3><p class="org">Schneider Electric · Boston (client engagement through Brandeis)</p><p>Scored 45 Physical AI use cases across 11 sectors; owned predictive maintenance and recommended a primary and backup technology partner.</p></div>
     <div class="x"><span class="when">May 2024 – Nov 2025</span><h3>Assistant Manager, Operations &amp; Supply Chain</h3><p class="org">Shakti Traders · Aurangabad</p><p>Planned inventory for 700+ products on 4–5% margins, where one bad forecast hit profit straight away.</p></div>
-    <div class="x"><span class="when">Jan – Apr 2025</span><h3>Intern</h3><p class="org">Endurance Technologies · Aurangabad</p><p>Built Java and SQL tools that replaced paper logs for production and EV test-track runs.</p></div>
+    <div class="x"><span class="when">Jan – Apr 2025</span><h3>Data Analyst Intern</h3><p class="org">Endurance Technologies · Aurangabad</p><p>Built Java and SQL tools that replaced paper logs for production and EV test-track runs.</p></div>
     
-    <div class="x"><span class="when">Nov 2026 – now</span><h3>SBE Captain · Alumni Engagement &amp; Fundraising Representative</h3><p class="org">Brandeis Business School · Brandeis Phonathon</p><p>Representing the business school, and talking with alumni every week about supporting Brandeis. Incoming TA, Advanced Data Analytics.</p></div>
-    <div class="x"><span class="when">Education</span><h3>MS Business Analytics (STEM)</h3><p class="org">Brandeis University · Jan 2026 – May 2027</p><p>Before that: Bachelor's in Data Science and Analysis, Jain University, Bengaluru (2021 – 2024).</p></div>
+    <div class="x"><span class="when">Nov 2026 – now</span><h3>SBE Captain</h3><p class="org">Brandeis School of Business and Economics · Waltham, MA</p><p>Representing the business school and helping prospective and current students get to know the program.</p></div>
+    <div class="x"><span class="when">Teaching</span><h3>Teaching Assistant, Advanced Data Analytics</h3><p class="org">Brandeis School of Business and Economics · Waltham, MA</p><p>Supporting students in Advanced Data Analytics: explaining methods and code in plain language.</p></div>
+    <div class="x"><span class="when">Sep 2026 – now</span><h3>Alumni Engagement &amp; Fundraising Representative</h3><p class="org">Brandeis Phonathon · Waltham, MA</p><p>Calling Brandeis alumni every week to reconnect them with the university and ask for their support.</p></div>
+    <div class="x wide"><span class="when">Education</span><h3>MS Business Analytics (STEM)</h3><p class="org">Brandeis University · Jan 2026 – May 2027</p><p>Before that: Bachelor's in Data Science and Analysis, Jain University, Bengaluru (2021 – 2024).</p></div>
   </div>
 </div></section>
 
@@ -555,7 +571,7 @@ let list = PRJ.slice(), cur = 0;
 const ext = h => /^https?:/.test(h);
 function build(){
   car.innerHTML = list.map((p, i) => { const c = COLORS[PRJ.indexOf(p) % COLORS.length];
-    return `<div class="card" data-i="${i}" style="background:${c};${DARK.has(c) ? 'color:#fff' : ''}"><div class="n"><span>${String(PRJ.indexOf(p) + 1).padStart(2,'0')}</span><span>${p.kind}</span></div><h3>${p.t}</h3><div class="vis">${vis[p.k] || ''}</div><div class="m"><b>${p.m[0]}</b><span>${p.m[1]}</span></div><button type="button" class="open" tabindex="-1">Open the story →</button></div>`; }).join('');
+    return `<div class="card" data-i="${i}" style="background:${c};${DARK.has(c) ? 'color:#fff' : ''}"><div class="n"><span>${String(PRJ.indexOf(p) + 1).padStart(2,'0')}${PRJ.indexOf(p) < 3 ? ' · ★ Top 3' : ''}</span><span>${p.kind}</span></div><h3>${p.t}</h3><div class="vis">${vis[p.k] || ''}</div><div class="m"><b>${p.m[0]}</b><span>${p.m[1]}</span></div><button type="button" class="open" tabindex="-1">Open the story →</button></div>`; }).join('');
   layout(); detail();
 }
 function layout(){
@@ -604,6 +620,13 @@ document.querySelectorAll('.filters button').forEach(b => b.onclick = () => {
   const f = b.dataset.f; list = PRJ.filter(p => f === 'all' || p.cat.split(' ').includes(f)); cur = 0; build(); });
 addEventListener('resize', layout);
 build();
+const allgrid = document.getElementById('allgrid'), allbtn = document.getElementById('allbtn');
+allgrid.innerHTML = PRJ.map((p, i) => { const c = COLORS[i % COLORS.length], cc = DARK.has(c) ? c : '#0B1B4D';
+  return `<button type="button" class="ag" data-k="${p.k}" style="--c:${cc}">${i < 3 ? '<span class="top">★ Top 3</span>' : ''}<small>${String(i + 1).padStart(2,'0')} · ${p.kind}</small><b>${p.t}</b><span class="mm"><strong>${p.m[0]}</strong><span>${p.m[1]}</span></span></button>`; }).join('');
+allbtn.addEventListener('click', () => { const open = allgrid.hidden; allgrid.hidden = !open; allbtn.setAttribute('aria-expanded', open); allbtn.textContent = open ? 'Hide the list ↑' : 'View all 11 projects at a glance ↓'; });
+allgrid.addEventListener('click', e => { const b = e.target.closest('.ag'); if (!b) return; const k = b.dataset.k;
+  if (!list.some(p => p.k === k)) { list = PRJ.slice(); document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', x.dataset.f === 'all')); build(); }
+  go(list.findIndex(p => p.k === k)); openStory(); });
 
 // ---------- toolkit cards ----------
 const KIT = [
