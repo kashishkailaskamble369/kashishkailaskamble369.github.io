@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ivory:#F5F2EA; --ink:#171717; --wine:#A61936; --coral:#FF574D; --line:#d9d3c6; }
+html { background: var(--ivory); color: var(--ink); -webkit-font-smoothing: antialiased; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { font-family: "Inter Tight", Inter, system-ui, sans-serif; overflow-x: hidden; }
+::selection { background: var(--wine); color: #fff; }
+:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 4px; }
+img { max-width: 100%; }
+
+/* Display type */
+.display { font-family: Anton, Impact, sans-serif; text-transform: uppercase; line-height: .86; letter-spacing: -.005em; font-weight: 400; }
+.serif-i { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; text-transform: none; letter-spacing: 0; }
+em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; color: var(--wine); }
+.mono { font-family: "JetBrains Mono", monospace; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; }
+.outline-text { color: transparent; -webkit-text-stroke: 1.5px var(--wine); }
+
+/* Film grain + data grid */
+.grain { pointer-events: none; position: fixed; inset: -50%; z-index: 90; opacity: .07; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain 1.2s steps(6) infinite; }
+@keyframes grain { 0%{transform:translate(0,0)} 20%{transform:translate(-3%,2%)} 40%{transform:translate(2%,-3%)} 60%{transform:translate(-2%,-1%)} 80%{transform:translate(3%,3%)} 100%{transform:translate(0,0)} }
+.gridlines { background-image: linear-gradient(to right, rgba(23,23,23,.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(23,23,23,.06) 1px, transparent 1px); background-size: 80px 80px; }
+.gridlines-dark { background-image: linear-gradient(to right, rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,.07) 1px, transparent 1px); background-size: 80px 80px; }
+
+/* Split text pieces */
+.split-line { display: block; overflow: hidden; padding-bottom: .04em; }
+.split-inner { display: inline-block; will-change: transform; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; gap: .55rem; border-radius: 999px; padding: .85rem 1.35rem; font-weight: 600; font-size: 15px; border: 1.5px solid currentColor; transition: background .25s, color .25s, border-color .25s; will-change: transform; }
+.btn-solid { background: var(--wine); border-color: var(--wine); color: #fff; }
+.btn-solid:hover { background: var(--coral); border-color: var(--coral); }
+.btn-ghost:hover { background: var(--ink); color: var(--ivory); border-color: var(--ink); }
+.btn-light { color: #fff; border-color: rgba(255,255,255,.5); }
+.btn-light:hover { background: #fff; color: var(--wine); }
+.ulink { background: linear-gradient(currentColor,currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .35s; padding-bottom: 2px; }
+.ulink:hover { background-size: 100% 1.5px; }
+
+/* Project visuals (SVG charts from case studies) */
+.vis svg { width: 100%; height: auto; display: block; }
+
+/* Orbit */
+.orbit { position: absolute; left: 50%; top: 50%; border: 1px dashed rgba(166,25,54,.28); border-radius: 50%; transform: translate(-50%,-50%); }
+.orbit-spin { position: absolute; inset: 0; animation: spin var(--dur, 60s) linear infinite; }
+.orbit-spin.rev { animation-direction: reverse; }
+.orbit-item { position: absolute; left: 50%; top: 50%; }
+.orbit-label { animation: spin var(--dur, 60s) linear infinite reverse; }
+.orbit-spin.rev .orbit-label { animation-direction: normal; }
+.orbit-wrap:hover .orbit-spin, .orbit-wrap:hover .orbit-label, .orbit-wrap:focus-within .orbit-spin, .orbit-wrap:focus-within .orbit-label { animation-play-state: paused; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Marquee */
+.marquee { display: flex; width: max-content; animation: marq 38s linear infinite; }
+.marquee.rev { animation-direction: reverse; }
+@keyframes marq { to { transform: translateX(-50%); } }
+
+/* Range input */
+input[type=range] { accent-color: var(--wine); }
+
+@media (prefers-reduced-motion: reduce) {
+  .grain, .marquee, .orbit-spin, .orbit-label { animation: none !important; }
+}
