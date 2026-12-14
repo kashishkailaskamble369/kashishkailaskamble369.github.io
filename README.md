@@ -10,7 +10,7 @@ Source code for my personal portfolio site: business, data and supply chain anal
 
 ## About
 
-I'm looking for full-time data analyst, business analyst, BI analyst and supply chain analyst roles starting June 2027 (STEM OPT, no sponsorship needed to start). Most recently I was a field project consultant for Schneider Electric. Before grad school I ran inventory, dispatch and supplier coordination in a family business, and built Java and SQLite production-tracking tools at Endurance Technologies.
+I'm open to full-time roles starting August 2027 and to a Spring 2027 internship (CPT), and I'm open to relocation (STEM OPT, no sponsorship needed to start). Most recently I was a strategy consultant on a Schneider Electric engagement. Before grad school I ran inventory, dispatch and supplier coordination at Shakti Traders, my family's business, and built Java and SQLite production-tracking tools at Endurance Technologies.
 
 ## Featured projects
 

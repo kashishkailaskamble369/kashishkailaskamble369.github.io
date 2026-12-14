@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kashishkailaskamble369.github.io/">
 <meta property="og:title" content="Kashish Kamble | Business &amp; Data Analyst">
-<meta property="og:description" content="Business & data analyst, available June 2027. Schneider Electric field project, Brandeis MSBA, SQL, Python, Tableau, Power BI.">
+<meta property="og:description" content="Business & data analyst: full-time from Aug 2027 or a Spring 2027 internship, open to relocation. Brandeis MSBA, Schneider Electric strategy consulting, SQL, Python, Tableau, Power BI.">
 <meta property="og:image" content="https://kashishkailaskamble369.github.io/og-card.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -411,6 +411,25 @@ footer{padding-top:28px}
 @keyframes floaty{50%{transform:translateY(-8px)}}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;translate:none}}
 
+/* Hero 3D portrait */
+.btn.soc svg{width:18px;height:18px}
+.stage{position:relative;height:380px;overflow:hidden;display:grid;place-items:center;perspective:900px;background:radial-gradient(420px 300px at 50% 55%,#3a2f8f 0%,transparent 70%),radial-gradient(300px 240px at 85% 10%,#5a1d4a 0%,transparent 70%),var(--con)}
+#orb{position:absolute;inset:0;width:100%;height:100%}
+.tilt{position:relative;width:min(232px,54%);aspect-ratio:4/5;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.tilt img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 26%;border-radius:22px;box-shadow:0 34px 60px -22px rgba(0,0,0,.75),0 0 0 4px rgba(255,255,255,.10);transform:translateZ(20px)}
+.shine{position:absolute;inset:0;border-radius:22px;transform:translateZ(21px);background:radial-gradient(circle at var(--mx,30%) var(--my,20%),rgba(255,255,255,.22),transparent 55%);pointer-events:none}
+.fchips{position:absolute;inset:0;z-index:3;pointer-events:none;transform:translate(var(--cx,0px),var(--cy,0px));transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.chip3d{position:absolute;font:600 12.5px var(--mono);background:rgba(255,255,255,.94);color:var(--con);padding:7px 11px;border-radius:999px;white-space:nowrap;box-shadow:0 14px 26px -12px rgba(0,0,0,.6);animation:bob 5.5s ease-in-out infinite}
+.c-a{top:16%;left:14%}.c-b{top:50%;right:10%;animation-delay:-1.8s}.c-c{bottom:12%;left:20%;animation-delay:-3.6s}
+@keyframes bob{50%{transform:translateY(-7px)}}
+.gtop{justify-content:space-between}
+.gsoc{display:flex;gap:8px}
+.gsoc a{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;transition:background .2s}
+.gsoc a:hover{background:var(--pink)}
+.gsoc svg{width:20px;height:20px}
+@media (max-width:520px){.stage{height:320px}.c-a{left:4%}.c-b{right:3%}.c-c{left:8%}.chip3d{font-size:11.5px}}
+@media (prefers-reduced-motion:reduce){.tilt{transform:none!important}}
+
 /* Cartoon guide */
 .guide{position:fixed;right:18px;bottom:0;z-index:40;display:flex;align-items:flex-end;gap:6px;pointer-events:none}
 .guide > *{pointer-events:auto}
@@ -643,19 +662,18 @@ dialog.lb::backdrop{background:rgba(23,22,47,.8)}
   <div>
     <p class="hello">Hi, I'm Kashish.</p>
     <h1>I've run operations. Now I make the numbers run them better.</h1>
-    <p class="lead">Most recently I was a field consultant for <b>Schneider Electric</b>, sizing Physical AI markets and recommending technology partners. I'm finishing my MS in Business Analytics at Brandeis, and before that I ran inventory and dispatch on real warehouse and factory floors, so I know which numbers a business actually runs on. I build the analysis in SQL, Python and R, then make it easy to use in Tableau and Power BI.</p>
-    <div class="cta"><a class="btn main" data-goatcounter-click="resume-download" href="Kashish_Kamble_Resume.pdf" target="_blank" rel="noopener">Download résumé</a><a class="btn" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+    <p class="lead">Most recently I was a strategy consultant on a <b>Schneider Electric</b> engagement, sizing Physical AI markets and recommending technology partners. I'm finishing my MS in Business Analytics at Brandeis, and before that I ran inventory and dispatch on real warehouse and factory floors, so I know which numbers a business actually runs on. I build the analysis in SQL, Python and R, then make it easy to use in Tableau and Power BI.</p>
+    <div class="cta"><a class="btn main" data-goatcounter-click="resume-download" href="Kashish_Kamble_Resume.pdf" target="_blank" rel="noopener">Download résumé</a><a class="btn" href="#projects">See my projects</a><a class="btn soc" href="https://www.linkedin.com/in/kashishkamble369/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z" fill="currentColor"/></svg>LinkedIn</a><a class="btn soc" href="https://github.com/kashishkailaskamble369" target="_blank" rel="noopener" aria-label="GitHub profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z" fill="currentColor"/></svg>GitHub</a></div>
     <div class="names"><p>Where I've worked and studied</p><span>Schneider Electric</span><span>Brandeis University</span><span>Endurance Technologies</span><span>Jain University</span></div>
   </div>
   <aside class="glance" aria-label="Candidate at a glance">
-    <div class="gtop"><img src="kashish-kamble.jpg" alt="Kashish Kamble" width="78" height="78"><div><b>Kashish Kamble</b><span>Business &amp; Data Analyst</span><br><em>Open to full-time roles</em></div></div>
+    <div class="stage" id="stage"><canvas id="orb" aria-hidden="true"></canvas><div class="tilt" id="tilt"><img src="kashish-kamble.jpg" alt="Kashish Kamble" width="800" height="1000"><span class="shine" aria-hidden="true"></span></div><div class="fchips" id="chips"><span class="chip3d c-a" aria-hidden="true">SQL · Python · R</span><span class="chip3d c-b" aria-hidden="true">Tableau · Power BI</span><span class="chip3d c-c" aria-hidden="true">ML · Gen AI</span></div></div><div class="gtop"><div><b>Kashish Kamble</b><span>Business &amp; Data Analyst</span><br><em>Open to full-time roles and internships</em></div><div class="gsoc"><a href="https://www.linkedin.com/in/kashishkamble369/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z" fill="currentColor"/></svg></a><a href="https://github.com/kashishkailaskamble369" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z" fill="currentColor"/></svg></a></div></div>
     <dl class="facts">
-      <div><dt>Available</dt><dd>June 2027, full time</dd></div>
-      <div><dt>Location</dt><dd>Waltham, MA (Boston area)</dd></div>
+      <div><dt>Available</dt><dd>Full time from Aug 2027 · Spring 2027 internship (CPT)</dd></div>
+      <div><dt>Location</dt><dd>Waltham, MA · open to relocation</dd></div>
       <div><dt>Work authorization</dt><dd>STEM OPT, up to 3 years. No sponsorship needed to start.</dd></div>
       <div><dt>Education</dt><dd>MS Business Analytics (STEM), Brandeis, May 2027</dd></div>
       <div><dt>Top tools</dt><dd>SQL, Python, R, Tableau, Power BI, Excel</dd></div>
-      <div><dt>Target roles</dt><dd>Data analyst, business analyst, BI analyst, supply chain analyst</dd></div>
     </dl>
   </aside>
   </div>
@@ -663,8 +681,8 @@ dialog.lb::backdrop{background:rgba(23,22,47,.8)}
   <ul class="hl" aria-label="Highlights">
     <li class="t1"><a href="#projects" data-proj="schneider-physical-ai"><b>45</b><span>Physical AI use cases scored for Schneider Electric</span><small>Across 11 sectors, to pick where the client should focus</small><i>See the project</i></a></li>
     <li class="t2"><a href="#projects" data-proj="nursing-home-llm"><b>1,590</b><span>automated tests of an AI on 418,947 records</span><small>Showed accuracy falling from 96% to 17% on long lists</small><i>See the project</i></a></li>
-    <li class="t3"><a href="#projects" data-proj="h1b-policy-mobility"><b>65,360</b><span>foot-traffic records mapped in Tableau</span><small>Did the 2025 H-1B change shift Boston's tech hubs?</small><i>See the project</i></a></li>
-    <li class="t4"><b>3 years</b><span>STEM OPT work authorization</span><small>No sponsorship needed to start. Available June 2027.</small><em>Easy to hire</em></li>
+    <li class="t3"><a href="#projects" data-proj="wegotyourback"><b>91%</b><span>precision catching fake job ads</span><small>A live machine-learning app, tested on 3,174 unseen ads</small><i>See the project</i></a></li>
+    <li class="t4"><b>3 years</b><span>STEM OPT work authorization</span><small>No sponsorship needed to start. Full time from Aug 2027.</small><em>Easy to hire</em></li>
   </ul>
   <div class="ask" id="ask">
     <div class="console">
@@ -674,7 +692,7 @@ dialog.lb::backdrop{background:rgba(23,22,47,.8)}
         <button type="button" data-q="hire" aria-pressed="true">Why should we hire her?</button>
         <button type="button" data-q="built">What has she built?</button>
         <button type="button" data-q="supply">Does she know supply chain?</button>
-        <button type="button" data-q="lead">Any leadership or campus roles?</button>
+        <button type="button" data-q="lead">Any leadership roles?</button>
         <button type="button" data-q="avail">When and where can she start?</button>
       </div>
       <div class="ans" id="ans" aria-live="polite"></div>
@@ -752,22 +770,22 @@ dialog.lb::backdrop{background:rgba(23,22,47,.8)}
   <div class="sh"><h2 id="e-h">Experience</h2><p>Pick a track to see each step along the way.</p></div>
   <div class="xtabs" role="tablist" aria-label="Experience type">
     <button type="button" role="tab" aria-selected="true" aria-controls="xp-work" id="xt-work" data-x="work"><b>Work</b><span>4 roles</span></button>
-    <button type="button" role="tab" aria-selected="false" aria-controls="xp-campus" id="xt-campus" data-x="campus" tabindex="-1"><b>Campus leadership</b><span>3 roles</span></button>
+    <button type="button" role="tab" aria-selected="false" aria-controls="xp-campus" id="xt-campus" data-x="campus" tabindex="-1"><b>Leadership</b><span>3 roles</span></button>
     <button type="button" role="tab" aria-selected="false" aria-controls="xp-edu" id="xt-edu" data-x="edu" tabindex="-1"><b>Education</b><span>2 degrees</span></button>
   </div>
 
   <div class="xgrid"><div>
   <ol class="tl" id="xp-work" role="tabpanel" aria-labelledby="xt-work">
-    <li><time>2026</time><div class="tc"><span class="lg c1">SE</span><div><h3>Field Project Consultant</h3><p class="org">Schneider Electric · Boston</p><p>Predictive maintenance and partner strategy for electrical infrastructure.</p><button type="button" class="chip" data-go="schneider-physical-ai">See the project</button></div><span class="when">May – Aug 2026</span></div></li>
+    <li><time>2026</time><div class="tc"><span class="lg c1">SE</span><div><h3>Strategy Consultant</h3><p class="org">Schneider Electric · Boston (client engagement through Brandeis)</p><p>Predictive maintenance and partner strategy for electrical infrastructure.</p><button type="button" class="chip" data-go="schneider-physical-ai">See the project</button></div><span class="when">May – Aug 2026</span></div></li>
     <li><time>2025</time><div class="tc"><span class="lg c1">ET</span><div><h3>Intern</h3><p class="org">Endurance Technologies · Aurangabad</p><p>Built production and test-track tracking tools in Java and SQL.</p><button type="button" class="chip" data-go="endurance-traceability">See the project</button></div><span class="when">Jan – Apr 2025</span></div></li>
-    <li><time>2024</time><div class="tc"><span class="lg c1">FB</span><div><h3>Assistant Manager, Operations</h3><p class="org">Family business · Aurangabad</p><p>Planned inventory for 700+ products in a business selling about ₹30 lakh (~$32K) a month, on 4–5% margins.</p></div><span class="when">May 2024 – Nov 2025</span></div></li>
+    <li><time>2024</time><div class="tc"><span class="lg c1">ST</span><div><h3>Assistant Manager, Operations &amp; Supply Chain</h3><p class="org">Shakti Traders · Aurangabad</p><p>Planned inventory for 700+ products in a business selling about ₹30 lakh (~$32K) a month, on 4–5% margins.</p></div><span class="when">May 2024 – Nov 2025</span></div></li>
     <li><time>2023</time><div class="tc"><span class="lg c1">PI</span><div><h3>Data Intern</h3><p class="org">PrepInsta</p><p>Python, SQL and Excel analysis, plus Tableau dashboards.</p></div><span class="when">Dec 2023 – Feb 2024</span></div></li>
   </ol>
 
   <ol class="tl" id="xp-campus" role="tabpanel" aria-labelledby="xt-campus" hidden>
     <li class="soon"><time>Next</time><div class="tc"><span class="lg c2">TA</span><div><h3>Teaching Assistant, Advanced Data Analytics</h3><p class="org">Brandeis School of Business and Economics</p><p>Joining the teaching team for this course.</p></div><span class="when up">Upcoming</span></div></li>
     <li class="live"><time>Now</time><div class="tc"><span class="lg c2">SC</span><div><h3>SBE Captain</h3><p class="org">Brandeis School of Business and Economics (SBE)</p></div><span class="when">Nov 2026 – now</span></div></li>
-    <li class="live"><time>Now</time><div class="tc"><span class="lg c2">PH</span><div><h3>Student Caller</h3><p class="org">Brandeis Phonathon</p><p>Talk with alumni about their Brandeis experience and why giving matters.</p></div><span class="when">Sep 2026 – now</span></div></li>
+    <li class="live"><time>Now</time><div class="tc"><span class="lg c2">PH</span><div><h3>Alumni Engagement &amp; Fundraising Representative</h3><p class="org">Brandeis Phonathon</p><p>Build relationships with alumni and share why supporting Brandeis matters.</p></div><span class="when">Sep 2026 – now</span></div></li>
   </ol>
 
   <ol class="tl" id="xp-edu" role="tabpanel" aria-labelledby="xt-edu" hidden>
@@ -776,8 +794,8 @@ dialog.lb::backdrop{background:rgba(23,22,47,.8)}
   </ol>
   </div>
   <aside class="xside" aria-live="polite">
-    <div class="xs" data-x="work"><p class="k">At a glance</p><b>4 roles across energy, manufacturing, edtech and a family business</b><ul><li>Client consulting for Schneider Electric</li><li>Built real tools used on a factory floor</li><li>Ran day-to-day operations for over a year</li></ul></div>
-    <div class="xs" data-x="campus" hidden><p class="k">At a glance</p><b>3 campus roles alongside a full-time master's</b><ul><li>SBE Captain, Brandeis School of Business and Economics</li><li>Weekly alumni calls for Phonathon</li><li>Incoming TA for Advanced Data Analytics</li></ul></div>
+    <div class="xs" data-x="work"><p class="k">At a glance</p><b>4 roles across energy, manufacturing, edtech and trading</b><ul><li>Client consulting for Schneider Electric</li><li>Built real tools used on a factory floor</li><li>Ran day-to-day operations for over a year</li></ul></div>
+    <div class="xs" data-x="campus" hidden><p class="k">At a glance</p><b>3 leadership roles alongside a full-time master's</b><ul><li>SBE Captain, Brandeis School of Business and Economics</li><li>Alumni engagement and fundraising for Phonathon</li><li>Incoming TA for Advanced Data Analytics</li></ul></div>
     <div class="xs" data-x="edu" hidden><p class="k">At a glance</p><b>STEM-designated master's, graduating May 2027</b><ul><li>Up to 3 years of work authorization on STEM OPT</li><li>Undergraduate focus on data science and analysis</li></ul></div>
   </aside>
   </div>
@@ -790,8 +808,8 @@ dialog.lb::backdrop{background:rgba(23,22,47,.8)}
       <h2 id="a-h">A little about me</h2>
       <p class="pull">“Most of what I know about data, I learned by needing it.”</p>
       <p>A stockout I could have seen coming. A supplier who was always late. A factory log nobody could search. Those everyday problems pulled me into analytics, and they're still the problems I like solving most.</p>
-      <p>I studied data science and analysis at Jain University in Bengaluru, then went back to the floor: running operations for my family's business in Aurangabad and building tracking tools at Endurance Technologies. Now I'm in the Boston area, finishing my master's at Brandeis.</p>
-      <p>Outside class, I'm usually working as an SBE Captain for the business school or on Phonathon calls with alumni. Both keep me practicing the other half of the job: listening first, then explaining clearly.</p>
+      <p>I studied data science and analysis at Jain University in Bengaluru, then went back to the floor: running operations at Shakti Traders, my family's business in Aurangabad and building tracking tools at Endurance Technologies. Now I'm finishing my master's at Brandeis, and I'm happy to relocate for the right team.</p>
+      <p>Outside class, I'm usually working as an SBE Captain for the business school or connecting with alumni for the Brandeis Phonathon. Both keep me practicing the other half of the job: listening first, then explaining clearly.</p>
     </div>
   </div>
   <div class="facts2">
@@ -811,14 +829,14 @@ dialog.lb::backdrop{background:rgba(23,22,47,.8)}
   <div class="cgrid">
     <div>
       <h2 id="c-h">Let's talk about your team.</h2>
-      <p class="sub">If you're hiring a data, business, BI or supply chain analyst for summer or fall 2027, I'd love to hear about the role.</p>
+      <p class="sub">If your team needs someone who turns data into decisions, I'd love to hear about the role: full time from August 2027, or a Spring 2027 internship.</p>
       <ol class="next">
         <li><div><b>Send a quick note</b><span>Use the form or email for roles and interviews. For a coffee chat, just message me on LinkedIn.</span></div></li>
         <li><div><b>15-minute call</b><span>I'll share how my experience fits what your team needs.</span></div></li>
         <li><div><b>Go deeper</b><span>I can walk you through any project in detail, including my approach and results.</span></div></li>
       </ol>
-      <div class="cbtns"><a class="btn wh em" href="#contact" data-u="kashishkamble2003" data-d="gmail.com">Email me</a><a class="btn ol" href="https://www.linkedin.com/in/kashishkamble369/" target="_blank" rel="noopener">Message on LinkedIn</a><a class="btn ol" href="Kashish_Kamble_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></div>
-      <div class="avail dark"><span class="dot"></span><div><b>Available June 2027</b><span>Full time, Boston area. STEM OPT, up to 3 years, no sponsorship needed to start.</span></div></div>
+      <div class="cbtns"><a class="btn wh em" href="#contact" data-u="kashishkamble2003" data-d="gmail.com">Email me</a><a class="btn ol" href="https://www.linkedin.com/in/kashishkamble369/" target="_blank" rel="noopener">Message on LinkedIn</a><a class="btn ol" href="https://github.com/kashishkailaskamble369" target="_blank" rel="noopener">GitHub</a><a class="btn ol" href="Kashish_Kamble_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></div>
+      <div class="avail dark"><span class="dot"></span><div><b>Available Aug 2027 · Spring 2027 internship</b><span>Full time, open to relocation. STEM OPT, up to 3 years, no sponsorship needed to start. CPT approved for internships.</span></div></div>
     </div>
     <div class="ccard">
       <div class="reach">
@@ -1019,7 +1037,7 @@ addEventListener('popstate', route);
 
 const Q = {
   hire: { h:"Why should we hire her?", li:[
-    "<b>She's done the job the data describes.</b> She ran inventory, restocking and dispatch in a family business, and built tracking tools on a factory floor.",
+    "<b>She's done the job the data describes.</b> She ran inventory, restocking and dispatch at Shakti Traders, her family's business, and built tracking tools on a factory floor.",
     "<b>She covers the whole analysis.</b> She can clean data in SQL and Python, model it in R, and present it in Tableau or Power BI.",
     "<b>She explains things simply.</b> She presented recommendations to Schneider Electric and talks with Brandeis alumni every week.",
     "<b>She's easy to hire.</b> STEM OPT covers up to 3 years, with no sponsorship needed to start."],
@@ -1031,18 +1049,18 @@ const Q = {
     "<b>Predicting medical insurance charges:</b> a regression model that explains about 75% of the variation in charges."],
     more:'<a href="#projects">See all projects</a>', sql:"SELECT title FROM projects ORDER BY impact DESC LIMIT 4;" },
   supply: { h:"Does she know supply chain?", li:[
-    "<b>Yes, hands-on.</b> She planned inventory for 700+ products in her family's business (about ₹30 lakh, ~$32K, in monthly sales) on 4–5% margins, so every stockout or overstock showed up in profit.",
+    "<b>Yes, hands-on.</b> She planned inventory for 700+ products at Shakti Traders, her family's business (about ₹30 lakh, ~$32K, in monthly sales) on 4–5% margins, so every stockout or overstock showed up in profit.",
     "<b>On the factory floor</b> at Endurance Technologies, she built production and test-track tracking tools.",
     "<b>In class</b> she optimized warehouse stocking with linear programming and mapped Tesla's supplier audits."],
     more:'The project explorer below is now filtered to supply chain work. <a href="#projects">Jump to it</a>', sql:"SELECT project FROM work WHERE area = 'supply chain';", hl:"supply" },
-  lead: { h:"Any leadership or campus roles?", li:[
+  lead: { h:"Any leadership roles?", li:[
     "<b>Teaching Assistant for Advanced Data Analytics</b> at the Brandeis business school, starting soon.",
     "<b>SBE Captain</b> at the Brandeis School of Business and Economics (SBE) since November 2026.",
-    "<b>Student Caller</b> for Brandeis Phonathon since September 2026: talks with alumni about their Brandeis experience."],
+    "<b>Alumni Engagement & Fundraising Representative</b> for the Brandeis Phonathon since September 2026: builds relationships with alumni and shares why supporting Brandeis matters."],
     sql:"SELECT role, org FROM campus_roles;" },
   avail: { h:"When and where can she start?", li:[
-    "<b>Start date:</b> June 2027, full time, after graduating in May 2027.",
-    "<b>Location:</b> Waltham, MA, in the Boston area.",
+    "<b>Start date:</b> full time from August 2027, after graduating in May 2027. Also open to a Spring 2027 internship (CPT approved).",
+    "<b>Location:</b> Waltham, MA today, and open to relocation.",
     "<b>Work authorization:</b> STEM OPT for up to 3 years. No sponsorship needed to start."],
     more:'<a href="#contact">Get in touch</a>', sql:"SELECT * FROM availability;" }
 };
@@ -1277,5 +1295,26 @@ route();
 }
 </script>
 <script data-goatcounter="https://kashishkailaskamble369.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(()=>{const stage=document.getElementById('stage'),tilt=document.getElementById('tilt'),chips=document.getElementById('chips'),cv=document.getElementById('orb');if(!stage||!cv)return;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,ctx=cv.getContext('2d');let W=0,H=0,dpr=Math.min(devicePixelRatio||1,2);
+function size(){const r=stage.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+size();addEventListener('resize',size);
+const N=320,pts=[],ga=Math.PI*(3-Math.sqrt(5));
+for(let i=0;i<N;i++){const y=1-(i/(N-1))*2,r=Math.sqrt(1-y*y),t=ga*i;pts.push([Math.cos(t)*r,y,Math.sin(t)*r])}
+const ring=[];for(let i=0;i<90;i++){const t=i/90*Math.PI*2;ring.push([Math.cos(t)*1.45,0,Math.sin(t)*1.45])}
+const cols=['232,51,109','92,225,198','185,181,255'];let a=0,px=0,py=0,run=true;
+function draw(){ctx.clearRect(0,0,W,H);const R=Math.min(W,H)*.40,cx=W/2,cy=H/2,ry=a+px*.6,rx=.35+py*.4,cY=Math.cos(ry),sY=Math.sin(ry),cX=Math.cos(rx),sX=Math.sin(rx);
+const P=[];function proj(p,k,tilt){let[x,y,z]=p;if(tilt){const c=Math.cos(.5),s=Math.sin(.5);[y,z]=[y*c-z*s,y*s+z*c]}let X=x*cY-z*sY,Z=x*sY+z*cY;let Y=y*cX-Z*sX;Z=y*sX+Z*cX;const f=3/(3+Z);P.push([cx+X*R*f,cy+Y*R*f,Z,k])}
+pts.forEach((p,i)=>proj(p,i%3,false));ring.forEach(p=>proj(p,0,true));P.sort((m,n)=>n[2]-m[2]);
+for(const[x,y,z,k]of P){const d=(1-z)/2,al=.18+.62*d;ctx.fillStyle=`rgba(${cols[k]},${al})`;ctx.beginPath();ctx.arc(x,y,.8+1.9*d,0,7);ctx.fill()}}
+function loop(){if(run){a+=.0035;draw()}requestAnimationFrame(loop)}
+if(reduce)draw();else{new IntersectionObserver(e=>{run=e[0].isIntersecting}).observe(stage);loop()}
+if(!reduce&&matchMedia('(hover:hover)').matches){stage.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;px=x;py=y;
+tilt.style.setProperty('--ry',(x*22)+'deg');tilt.style.setProperty('--rx',(-y*18)+'deg');tilt.style.setProperty('--mx',(x+.5)*100+'%');tilt.style.setProperty('--my',(y+.5)*100+'%');chips.style.setProperty('--cx',(x*-26)+'px');chips.style.setProperty('--cy',(y*-18)+'px')});
+stage.addEventListener('pointerleave',()=>{px=py=0;chips.style.setProperty('--cx','0px');chips.style.setProperty('--cy','0px');tilt.style.setProperty('--ry','0deg');tilt.style.setProperty('--rx','0deg')})}
+else if(!reduce){let t=0;(function idle(){t+=.02;tilt.style.setProperty('--ry',Math.sin(t)*8+'deg');tilt.style.setProperty('--rx',Math.cos(t*.7)*5+'deg');setTimeout(idle,60)})()}
+})();
+</script>
 </body>
 </html>
