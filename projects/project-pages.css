@@ -39,3 +39,12 @@ dialog.lb svg{display:block;width:100%;height:auto}
 dialog.lb button{display:block;margin:0 0 0 auto;font:700 14px 'IBM Plex Sans',sans-serif;border:0;border-top:2px solid var(--ink);width:100%;background:var(--white);padding:12px;cursor:pointer}
 @media(max-width:650px){.grid,.numbers{grid-template-columns:1fr}main{padding-top:36px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.deck{margin-top:48px}
+.deck>p{margin-top:0}
+.slides{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fbfbfe;box-shadow:0 24px 40px -28px rgba(23,22,47,.5)}
+.slides img{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#f1f0f7;cursor:pointer;user-select:none}
+.slide-bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--white);border-top:1px solid var(--line);flex-wrap:wrap}
+.slide-bar button{font:700 15px 'IBM Plex Sans',sans-serif;border:1.5px solid var(--ink);border-radius:10px;background:var(--white);color:var(--ink);padding:6px 14px;cursor:pointer}
+.slide-bar button:hover{border-color:#e8336d;color:#e8336d}
+.slide-bar .count{font-weight:600;color:var(--muted);min-width:4.5em;text-align:center}
+.slide-bar .dl{margin-left:auto;font-weight:600;font-size:15px}
